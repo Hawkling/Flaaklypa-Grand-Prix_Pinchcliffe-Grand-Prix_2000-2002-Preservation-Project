@@ -18,7 +18,7 @@ Spill som ikke lenger selges bør bevares og bli offentlig arkivert av Nasjonalb
 
 Hvis offisielle nyutgivelser eller remastere blir tilgjengelige på GOG eller Steam, er den beste måten å støtte rettighetshaverne på å kjøpe disse. Bedre tilgjengelighet av eldre versjoner kan også skape økt interesse for nyere utgivelser, som *[Flåklypa Grand Prix (2021)](https://store.steampowered.com/app/3352670)*. Interesse for offisielle nyutgivelser kan også vises ved å stemme på [GOG Dreamlist](https://www.gog.com/dreamlist/game/pinchcliffe-grand-prix-2000).
 
-Offisielle nyutgivelser, remastere, offentlig og frivillig arkivering, blant annet gjennom Archive.org spiller alle en viktig rolle i bevaringen av Norges digitale spillhistorie.
+Offisielle nyutgivelser, remastere, offentlig og frivillig arkivering, blant annet gjennom Archive.org har alle en viktig rolle i bevaringen av Norges digitale spillhistorie.
 
 ---
 
