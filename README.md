@@ -11,17 +11,6 @@ These games have not been commercially available for many years.
 
 ---
 
-## Legal Notice
-*Flåklypa Grand Prix / Pinchcliffe Grand Prix* and related intellectual property remain the property of their respective rights holders.
-
-This is an unofficial preservation project and is not affiliated with, endorsed by, or sponsored by any rights holder.
-
-Users are responsible for ensuring they have the legal right to use any software referenced by this project.
-
-The repository does **not include the original game, installation media, or copyrighted game assets.** Links to third-party sources are provided for preservation purposes only. Availability and legality of third-party sources may vary by jurisdiction.
-
----
-
 ### Tilgang til spillet
 De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersielt tilgjengelige. For å bevare vår kulturarv finnes det arkiverte kopier på Archive.org.
 
@@ -103,6 +92,17 @@ Offisielle nyutgivelser, remastere, offentlig og frivillig arkivering, blant ann
 Takk til mullemekk på Archive.org for den nåværende opplastingen av gullutgaven.
 
 Takk til alle som hjelper å arkivere norske spill, eller gir ut info på nett!
+
+---
+
+## Legal Notice
+*Flåklypa Grand Prix / Pinchcliffe Grand Prix* and related intellectual property remain the property of their respective rights holders.
+
+This is an unofficial preservation project and is not affiliated with, endorsed by, or sponsored by any rights holder.
+
+Users are responsible for ensuring they have the legal right to use any software referenced by this project.
+
+The repository does **not include the original game, installation media, or copyrighted game assets.** Links to third-party sources are provided for preservation purposes only. Availability and legality of third-party sources may vary by jurisdiction.
 
 ## License
 * **Documentation & Preservation:** Released under **[The Unlicense](https://unlicense.org/)**.
