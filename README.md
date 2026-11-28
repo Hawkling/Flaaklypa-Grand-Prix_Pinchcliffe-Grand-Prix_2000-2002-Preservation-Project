@@ -23,7 +23,7 @@ The repository does **not include the original game, installation media, or copy
 ---
 
 ### Tilgang til spillet
-De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersielt tilgjengelige. For å bevare vår kulturarv finnes det fellesskapsarkiverte kopier på Archive.org.
+De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersielt tilgjengelige. For å bevare vår kulturarv finnes det arkiverte kopier på Archive.org.
 
 * [Gullutgave (2002)](https://archive.org/details/flaklypagullutgave) Guiden er for denne.
 * [Originalen (2000)](https://archive.org/details/flaklypa-grand-prix-cracket) Guide følger med.
