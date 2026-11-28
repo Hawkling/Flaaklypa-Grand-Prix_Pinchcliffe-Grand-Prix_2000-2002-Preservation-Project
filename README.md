@@ -64,13 +64,6 @@ Anbefalt oppsett er nå fullført. **Kos deg :)**
 
 ---
 
-## Håper å få arkivere
-* Engelsk (Pinchcliffe Grand Prix)
-* Dansk (Bjergkøbing Grand Prix)
-* Svensk (Flåklypa Grand Prix)
-
----
-
 ## Eksterne lenker
 * [Wikipedia](https://no.wikipedia.org/wiki/Fl%C3%A5klypa_Grand_Prix_(PC-spill)) - [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Pinchcliffe_Grand_Prix) (shortcuts, savegame location, cheats) - Begge oppdatert av meg :)
 * [FlåklypaFix](https://sites.google.com/view/flaklypafix/): Kilde for offisielle oppdateringer - [Caprino.no arkiv alternativ](https://web.archive.org/web/20260000000000*/http://www.caprino.no/pages/oppdateringer.html)
@@ -84,7 +77,16 @@ Anbefalt oppsett er nå fullført. **Kos deg :)**
 * [List of Norwegian-developed games](https://www.reddit.com/r/Norway/comments/1tbbiv4/saw_the_games_of_norway_event_decided_to_look_for/) (Including non-Norwegian language titles)
 * [Steam Search Filters Proposal](https://steamcommunity.com/discussions/forum/10/571552997743547079/) ("No Language Required" initiative)
 
+### Lister, inkludert nedlastninger av andre gamle spill på norsk:
+* [Norske Spill](https://docs.google.com/document/d/1z9JZP0HW1Kh00A8eoURWjbMuwGwXdgUcaTq5y7_s3_A/edit?usp=sharing)
+* [Gamle dataspill på norsk](https://docs.google.com/document/d/1w7Gf6GdEWutyL1H9C-toqpUmqJSfMy4KxLsM73XrQNs/edit?usp=sharing)
 
+---
+
+## Håper å få arkivere
+* Engelsk (Pinchcliffe Grand Prix)
+* Dansk (Bjergkøbing Grand Prix)
+* Svensk (Flåklypa Grand Prix)
 
 ---
 
