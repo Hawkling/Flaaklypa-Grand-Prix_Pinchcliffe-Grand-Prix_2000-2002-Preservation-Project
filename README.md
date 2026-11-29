@@ -43,7 +43,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 >
 > Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `.exe`-filen.
 
-#### Sterkt anbefalt: Borderless fullscreen med dgVoodoo2
+#### Sterkt anbefalt: dgVoodoo2 for Borderless fullscreen og høyere oppløsning
 4. [Last ned dgVoodoo2](https://dege.freeweb.hu/dgVoodoo2/dgVoodoo2/)
 5. Kopier `dgVoodooCpl.exe`, `dgVoodoo.conf` og filer fra `MS\x86` (inkl. `DDraw.dll`) til spillmappen. (Sammen med FGP.exe)
 6. Åpne `dgVoodooCpl.exe`:
