@@ -50,7 +50,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
     * **General:** Scaling mode: *Unspecified* (16:9) eller *Keep aspect ratio* (4:3). - Bilde strekkes med 16:9
     * **[DirectX](https://imgur.com/BzplWw1):** Velg ønsket oppløsning og slå av "dgVoodoo Watermark".
     * [Høyreklikk, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
-    * **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver *Borderless*, *Fullscreen size* og *Fake*.
+    * **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "*Borderless*", "*Fullscreen size*" og "*Fake*".
 
 Anbefalt oppsett er nå fullført. **Kos deg :)**
 
