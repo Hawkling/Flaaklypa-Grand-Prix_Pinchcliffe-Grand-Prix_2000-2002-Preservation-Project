@@ -37,7 +37,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 * [Stem på GOG Dreamlist for nyutgivelse!](https://www.gog.com/dreamlist/game/pinchcliffe-grand-prix-2000)
 * Uten Windows: [Linux gjennom Lutris](https://lutris.net/games/pinchcliffe-grand-prix/) - [Linux guide av tjerandb](https://github.com/tjerandb/Flaklypa_Grand_Prix_2000-2002_Preservation_Project/blob/main/linux.md) - [Mac guide](https://hals.app/blog/fgp-modern/)
 
-### Installasjonsguide: Gullutgave (2002)
+### Installasjonsguide for windows 11: Flåklypa Grand Prix Gullutgave (2002)
 1. Monter CD-filene med [WinCDEmu](https://wincdemu.sysprogs.org/) (eller pakk dem ut med [Universal Extractor](https://github.com/bioruebe/uniextract2)) og installer i denne rekkefølgen:
     * FGPGULL1.mdf (CD1 Hvit)
     * FGPGULL2.mdf (CD2 Svart)
