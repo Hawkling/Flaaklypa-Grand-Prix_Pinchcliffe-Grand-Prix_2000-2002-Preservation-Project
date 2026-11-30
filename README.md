@@ -54,7 +54,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 5. Kopier `dgVoodooCpl.exe`, `dgVoodoo.conf` og filer fra `MS\x86` (inkl. `DDraw.dll`) til spillmappen. (Sammen med FGP.exe)
 6. Åpne `dgVoodooCpl.exe`:
     * **General:** Scaling mode: *Unspecified* (16:9) eller *Keep aspect ratio* (4:3). - Bilde strekkes med 16:9
-    * **[DirectX](https://imgur.com/BzplWw1):** Velg din skjerms **resolution/oppløsning** og slå av "**dgVoodoo Watermark**".
+    * **[DirectX](https://imgur.com/BzplWw1):** Velg **resolution/oppløsning** og slå av "**dgVoodoo Watermark**".
     * [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
     * **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**".
 
