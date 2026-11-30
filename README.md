@@ -14,7 +14,7 @@ These games have not been commercially available for many years.
 ## Bevaring av norsk spillhistorie og digital kulturarv
 Jeg hadde kjøp 2000-2002 versjonen på GOG eller Steam med en gang!
 
-Spill som ikke lenger blir solgt burde alle bli offentlig arkivert etter en viss tid så de ikke blir tapt. F. eks 10år etter slutt for salg, da hadde rettighetshaverne sjanse til å fikse det hvis de ville.
+Spill som ikke lenger blir solgt burde alle bli offentlig arkivert etter en viss tid så de ikke blir tapt. For eksempel 10år etter slutt for salg, da hadde rettighetshaverne sjanse til å fikse det hvis de ville.
 
 Norsk spillhistorie er del av kulturarven vår, og bør bevares for fremtidige generasjoner. Uten og være avhengig av frivillig arkivering, via f. eks Archive.org.
 
