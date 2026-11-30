@@ -12,7 +12,7 @@ These games have not been commercially available for many years.
 ---
 
 ## Bevaring av norsk spillhistorie og digital kulturarv
-Jeg hadde kjøp 2000-2002 versjonen på GOG eller Steam, med en gang!
+Jeg hadde kjøp 2000-2002 versjonen på GOG eller Steam med en gang!
 
 Spill som ikke lenger blir solgt burde alle bli offentlig arkivert etter en viss tid så de ikke blir tapt. 
 
@@ -20,7 +20,7 @@ Norsk spillhistorie er del av kulturarven vår, og bør bevares for fremtidige g
 
 Så vidt jeg forstår så har det [siden 2018 vært avleveringsplikt for norske dataspill](https://www.pressfire.no/artikkel/uannonsert-lovendring-setter-norsk-spillhistorie-p-spill), for å bevare norsk digital kulturhistorie.
 
-Nasjonalbiblioteket hadde [opptil 2025 kun arkivert 27 norske spill](https://www.nrk.no/kultur/dataspill-forsvinner-selv-om-nasjonalbiblioteket-plikter-a-bevare-dem-1.17156471), selv de sier "loven sier spill skal bevares". De 27 er heller ikke tilgjengelige gjennom internet.
+Nasjonalbiblioteket hadde [opptil 2025 kun arkivert 27 norske spill](https://www.nrk.no/kultur/dataspill-forsvinner-selv-om-nasjonalbiblioteket-plikter-a-bevare-dem-1.17156471), selv de sier at "loven sier spill skal bevares". Ingen av de 27 er tilgjengelige gjennom internet.
 
 Bedre tilgjengelighet av gamle spill kunne også unngått at det kulturelle fotavtrykket til mange norske spill forsvinner, og skapt økt interesse for nyere utgivelser, som Flåklypa Grand Prix [2021](https://store.steampowered.com/app/1668080/Pinchcliffe_Grand_Prix)/[2025](https://store.steampowered.com/app/3352670/Pinchcliffe_Grand_Prix_Anniversary_Edition). 
 
@@ -49,16 +49,16 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 >
 > Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `.exe`-filen.
 
-#### Sterkt anbefalt: dgVoodoo2 for Borderless fullscreen og høyere oppløsning
+#### **Sterkt anbefalt: dgVoodoo2 for "Borderless windowed fullscreen" og høyere oppløsning.**
 4. [Last ned dgVoodoo2](https://dege.freeweb.hu/dgVoodoo2/dgVoodoo2/)
 5. Kopier `dgVoodooCpl.exe`, `dgVoodoo.conf` og filer fra `MS\x86` (inkl. `DDraw.dll`) til spillmappen. (Sammen med FGP.exe)
 6. Åpne `dgVoodooCpl.exe`:
     * **General:** Scaling mode: *Unspecified* (16:9) eller *Keep aspect ratio* (4:3). - Bilde strekkes med 16:9
-    * **[DirectX](https://imgur.com/BzplWw1):** Velg ønsket oppløsning og slå av "dgVoodoo Watermark".
-    * [Høyreklikk, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
-    * **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "*Borderless*", "*Fullscreen size*" og "*Fake*".
+    * **[DirectX](https://imgur.com/BzplWw1):** Velg **ønsket oppløsning** og slå av "**dgVoodoo Watermark**".
+    * [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
+    * **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**".
 
-Anbefalt oppsett er nå fullført. **Kos deg :)**
+**Kos deg :)**
 
 ---
 
