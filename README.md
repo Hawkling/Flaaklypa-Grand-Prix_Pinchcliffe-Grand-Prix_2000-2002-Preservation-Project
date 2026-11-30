@@ -12,7 +12,7 @@ These games have not been commercially available for many years.
 ---
 
 ## Bevaring av norsk spillhistorie og digital kulturarv
-Jeg hadde kjøp 2000-2002 versjonen på GOG eller Steam med en gang!
+Jeg hadde kjøpt 2000-2002 versjonen på GOG eller Steam med en gang!
 
 Spill som ikke lenger blir solgt burde alle bli offentlig arkivert etter en viss tid så de ikke blir tapt. Gi rettighetshaverne for eksempel 10år etter slutt for salg, da har de sjanse til å fikse det hvis de vil.
 
@@ -63,7 +63,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 ---
 
 ## Troubleshooting
-* **Svart skjerm/Alt-Tabbing:** Uten dgVoodoo2 kjører spillet som "excklusive Fullscreen mode" i "low resolution", som kan gi flere problemer på moderne windows. Inkludert: svart skjerm i flere sekunder når spillet åpnes og lukkes, endringer i skjermoppsettet, feil farger når man tabber tilbake til spillet, og mer.
+* **Svart skjerm/Alt-Tab:** Uten dgVoodoo2 kjører spillet som "excklusive Fullscreen mode" i "low resolution", som kan gi flere problemer på moderne windows. Inkludert: svart skjerm i flere sekunder når spillet åpnes og lukkes, endringer i skjermoppsettet, feil farger når man tabber tilbake til spillet, og mer.
 * **Flere skjermer:** Bruk dgVoodoo2 for å tvinge spillet inn i "borderless windowed mode".
 * **Steam overlay/Controllers:** Hvis du legger til spillet som et "non-steam game" for å kunne bruke kontrollerkonfigurasjoner, vil kompatibilitetsinnstillingen for Windows XP føre til at `.exe`-filen kjøres som admin. Dette krever at **også Steam kjøres som admin** for at Overlay og kontroller skal registreres.
 * **[PCGamingWiki](https://www.pcgamingwiki.com/wiki/Pinchcliffe_Grand_Prix)** - For andre problemer sjekk "glossary pages".
@@ -73,7 +73,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 ## Eksterne lenker
 * [Wikipedia](https://no.wikipedia.org/wiki/Fl%C3%A5klypa_Grand_Prix_(PC-spill)) - [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Pinchcliffe_Grand_Prix) (shortcuts, savegame location, cheats) - Begge oppdatert av meg :)
 * [FlåklypaFix](https://sites.google.com/view/flaklypafix/): Kilde for offisielle oppdateringer - [Caprino.no arkiv alternativ](https://web.archive.org/web/20260000000000*/http://www.caprino.no/pages/oppdateringer.html)
-* [Guide for å finne minigames](https://imgur.com/gallery/Hi9UwkT)
+* [Guide til å finne minigames](https://imgur.com/gallery/Hi9UwkT)
 * [Arkivert Caprino.no](https://web.archive.org/web/*/http://www.caprino.no/pages/*)
 * [Norsk Dub Wiki](https://norske-dubber.fandom.com/no/wiki/Fl%C3%A5klypa_Grand_Prix_(Spill))
 
