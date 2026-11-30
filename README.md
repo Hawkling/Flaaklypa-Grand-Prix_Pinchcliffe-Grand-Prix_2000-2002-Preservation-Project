@@ -12,6 +12,20 @@ These games have not been commercially available for many years.
 ---
 
 ## Bevaring av norsk spillhistorie og digital kulturarv
+Jeg hadde kjøp 2000-2002 versjonen på GOG eller Steam, med en gang!
+
+Spill som ikke lenger blir solgt burde alle bli offentlig arkivert etter en viss tid så de ikke blir tapt. 
+
+Norsk spillhistorie er del av kulturarven vår, og bør bevares for fremtidige generasjoner. Uten og være avhengig av frivillig arkivering, via f. eks Archive.org.
+
+[Så vidt jeg forstår så har det siden 2018 vært avleveringsplikt for norske dataspill, for å bevare norsk digital kulturhistorie.]([url](https://www.pressfire.no/artikkel/uannonsert-lovendring-setter-norsk-spillhistorie-p-spill))
+Nasjonalbiblioteket hadde opptil 2025 kun arkivert 27 norske spill, selv de sier "loven sier spill skal bevares". De 27 er heller ikke tilgjengelige gjennom internet.
+
+Bedre tilgjengelighet av gamle spill kunne også unngått at det kulturelle fotavtrykket til mange norske spill forsvinner, og skapt økt interesse for nyere utgivelser, som Flåklypa Grand Prix (2021/2025). Interesse for offisielle nyutgivelser kan også vises ved å stemme på GOG Dreamlist.
+
+---
+OLD
+
 Mange eldre norske PC-spill blir ikke lenger solgt og risikerer å gå tapt, til tross for at de er 100 % digitale. De er en viktig del av Norges digitale spillhistorie.
 
 Spill som ikke lenger selges bør bevares og bli offentlig arkivert av Nasjonalbiblioteket eller et lignende alternativ, fremfor å være avhengige av frivillige og Archive.org for langsiktig bevaring. [I 2025 hadde de totalt bare arkivert 27 spill](https://www.nrk.no/kultur/dataspill-forsvinner-selv-om-nasjonalbiblioteket-plikter-a-bevare-dem-1.17156471).
