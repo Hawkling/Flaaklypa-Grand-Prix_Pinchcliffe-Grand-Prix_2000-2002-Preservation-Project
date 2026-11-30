@@ -43,7 +43,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
     * FGPGULL2.mdf (CD2 Svart)
     * FGPGULL1.mdf (CD1 Hvit) igjen.
 2. Oppdater med `FGPGOLD_UPD12.exe` - Andre oppdateringer arkivert på [FlåklypaFix](https://sites.google.com/view/flaklypafix/)
-3. Erstatt `FGP.exe` i `C:\Program Files (x86)\Flåklypa Grand Prix` med [den moderne versjonen - replacement executable](https://github.com/Hawkling/Flaklypa-Grand-Prix_2000-2002_Preservation-Project/releases). (samme fil som archive.org)
+3. Erstatt `FGP.exe` i `C:\Program Files (x86)\Flåklypa Grand Prix` med [den moderne versjonen - replacement executable](https://github.com/Hawkling/Flaklypa_Grand_Prix_2000-2002_Preservation_Project/releases/tag/replacement-executable). (samme fil som archive.org)
 
 > **Grunnleggende installasjon fullført. Du kan spille nå.** Lag en snarvei til skrivebordet. 
 >
@@ -54,7 +54,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 5. Kopier `dgVoodooCpl.exe`, `dgVoodoo.conf` og filer fra `MS\x86` (inkl. `DDraw.dll`) til spillmappen. (Sammen med FGP.exe)
 6. Åpne `dgVoodooCpl.exe`:
     * **General:** Scaling mode: *Unspecified* (16:9) eller *Keep aspect ratio* (4:3). - Bilde strekkes med 16:9
-    * **[DirectX](https://imgur.com/BzplWw1):** Velg **ønsket oppløsning** og slå av "**dgVoodoo Watermark**".
+    * **[DirectX](https://imgur.com/BzplWw1):** Velg din skjerms **resolution/oppløsning** og slå av "**dgVoodoo Watermark**".
     * [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
     * **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**".
 
@@ -79,7 +79,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 * [Norsk Dub Wiki](https://norske-dubber.fandom.com/no/wiki/Fl%C3%A5klypa_Grand_Prix_(Spill))
 
 ### Andre prosjekter
-* [Liste over PC Spill med norsk tale og skrift](https://www.reddit.com/r/norge/comments/1tctxoi/) (Project/Report form: [Link](https://docs.google.com/forms/d/e/1FAIpQLSf8JcEtqf-u4Zv1LU3e7uycHVuK311ZcRte9n_gU3zFocXjMg/viewform))
+* [Liste over PC Spill med norsk tale og skrift](https://www.reddit.com/r/norge/comments/1tctxoi/) (Project/Report form: [Link](https://docs.google.com/forms/d/e/1FAIpQLSf8JcEtqf-u4Zv1LU3e7uycHVuK311ZcRte9n_gU3zFocXjMg/viewform)) Blir nok lenge til jeg gjør dette skikkelig.
 * [List of PC games with Norwegian support (English)](https://www.reddit.com/r/Norway/comments/1tcpetk/huge_list_of_video_games_available_in_norwegian/)
 * [List of Norwegian-developed games](https://www.reddit.com/r/Norway/comments/1tbbiv4/saw_the_games_of_norway_event_decided_to_look_for/) (Including non-Norwegian language titles)
 * [Steam Search Filters Proposal](https://steamcommunity.com/discussions/forum/10/571552997743547079/) ("No Language Required" initiative)
