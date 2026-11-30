@@ -20,7 +20,7 @@ Norsk spillhistorie er del av kulturarven vår, og bør bevares for fremtidige g
 
 Så vidt jeg forstår så har det [siden 2018 vært avleveringsplikt for norske dataspill](https://www.pressfire.no/artikkel/uannonsert-lovendring-setter-norsk-spillhistorie-p-spill), for å bevare norsk digital kulturhistorie.
 
-Nasjonalbiblioteket hadde [opptil 2025 kun arkivert 27 norske spill](https://www.nrk.no/kultur/dataspill-forsvinner-selv-om-nasjonalbiblioteket-plikter-a-bevare-dem-1.17156471), selv de sier at "loven sier spill skal bevares". Ingen av de 27 er tilgjengelige gjennom internet.
+Nasjonalbiblioteket hadde [opptil 2025 kun arkivert 27 norske spill](https://www.nrk.no/kultur/dataspill-forsvinner-selv-om-nasjonalbiblioteket-plikter-a-bevare-dem-1.17156471), de selv sier at "loven sier spill skal bevares". Ingen av de 27 er tilgjengelige gjennom internet.
 
 Bedre tilgjengelighet av gamle spill kunne også unngått at det kulturelle fotavtrykket til mange norske spill forsvinner, og skapt økt interesse for nyere utgivelser, som remaken "Flåklypa Grand Prix [2021](https://store.steampowered.com/app/1668080/Pinchcliffe_Grand_Prix)/[2025](https://store.steampowered.com/app/3352670/Pinchcliffe_Grand_Prix_Anniversary_Edition)". 
 
