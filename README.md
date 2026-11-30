@@ -22,7 +22,7 @@ Norsk spillhistorie er del av kulturarven vår, og bør bevares for fremtidige g
 
 [Nasjonalbiblioteket hadde opptil 2025 kun arkivert 27 norske spill, selv de sier "loven sier spill skal bevares"](https://www.nrk.no/kultur/dataspill-forsvinner-selv-om-nasjonalbiblioteket-plikter-a-bevare-dem-1.17156471). De 27 er heller ikke tilgjengelige gjennom internet.
 
-Bedre tilgjengelighet av gamle spill kunne også unngått at det kulturelle fotavtrykket til mange norske spill forsvinner, og skapt økt interesse for nyere utgivelser, som Flåklypa Grand Prix ([2021](https://store.steampowered.com/app/1668080/Pinchcliffe_Grand_Prix)/[2025](https://store.steampowered.com/app/3352670/Pinchcliffe_Grand_Prix_Anniversary_Edition). 
+Bedre tilgjengelighet av gamle spill kunne også unngått at det kulturelle fotavtrykket til mange norske spill forsvinner, og skapt økt interesse for nyere utgivelser, som Flåklypa Grand Prix [2021](https://store.steampowered.com/app/1668080/Pinchcliffe_Grand_Prix)/[2025](https://store.steampowered.com/app/3352670/Pinchcliffe_Grand_Prix_Anniversary_Edition). 
 
 Interesse for offisielle nyutgivelser kan også vises ved å stemme på [GOG Dreamlist](https://www.gog.com/dreamlist/game/pinchcliffe-grand-prix-2000).
 
