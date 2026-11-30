@@ -84,7 +84,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 * [List of Norwegian-developed games](https://www.reddit.com/r/Norway/comments/1tbbiv4/saw_the_games_of_norway_event_decided_to_look_for/) (Including non-Norwegian language titles)
 * [Steam Search Filters Proposal](https://steamcommunity.com/discussions/forum/10/571552997743547079/) ("No Language Required" initiative)
 
-### Lister, inkluderer nedlastninger til andre gamle spill på norsk:
+### Andres lister, inkluderer nedlastninger til andre gamle spill på norsk:
 * [Norske Spill](https://docs.google.com/document/d/1z9JZP0HW1Kh00A8eoURWjbMuwGwXdgUcaTq5y7_s3_A/edit?usp=sharing)
 * [Gamle dataspill på norsk](https://docs.google.com/document/d/1w7Gf6GdEWutyL1H9C-toqpUmqJSfMy4KxLsM73XrQNs/edit?usp=sharing)
 
