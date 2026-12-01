@@ -69,7 +69,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 11. **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**". Trykk apply.
 > Lag en `FGP.exe` snarvei til skrivebordet.
 > 
-> Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `.exe`-filen.
+> Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `FGP.exe`.
 
 **Kos deg :)**
 
