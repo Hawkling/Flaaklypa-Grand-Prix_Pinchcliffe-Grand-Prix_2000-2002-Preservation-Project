@@ -57,9 +57,10 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 > >  3840x2160(4k) 16:9 blir til 2880x2160 for 4:3.
 > >  2560×1440  16:9, blir til 1920x1440 for 4:3.
 > >  1920×1080  16:9, blir til 1440×1080 for 4:3.
-    * **[DirectX](https://imgur.com/BzplWw1):** Velg **resolution/oppløsning** og slå av "**dgVoodoo Watermark**". (Jeg bruker samme resolution som skjermen min, strekkes da til 16:9)
-    * [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
-    * **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**".
+8. 
+9.  **[DirectX](https://imgur.com/BzplWw1):** Velg **resolution/oppløsning** og slå av "**dgVoodoo Watermark**". (Jeg bruker samme resolution som skjermen min, strekkes da til 16:9)
+10.  [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
+11.  **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**".
 > Lag en snarvei til skrivebordet.  Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `.exe`-filen.
 **Kos deg :)**
 
