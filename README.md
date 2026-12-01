@@ -52,6 +52,11 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 6. Kopier `dgVoodooCpl.exe`, `dgVoodoo.conf` og filer fra `MS\x86` (inkl. `DDraw.dll`) til spillmappen. (Sammen med FGP.exe)
 7. Åpne `dgVoodooCpl.exe`:
     * **General:** Scaling mode: *Keep aspect ratio* (4:3) eller *Unspecified* (fyller skjermen, mest sannsynlig 16:9, gjør at bilde strekkes).
+> > Med unspecified og samme resolution som skjermen din strekker bilde seg, mest sannsynlig til 16:9, dette bruker jeg mest.
+> > Med Centered, keep aspect ratio, og en resolution med samme høyde som skjermen din, så blir det 4:3.
+> > > 3840x2160(4k) 16:9 blir til 2880x2160 for 4:3.
+> > > 2560×1440  16:9, blir til 1920x1440 for 4:3.
+> > > 1920×1080  16:9, blir til 1440×1080 for 4:3.
     * **[DirectX](https://imgur.com/BzplWw1):** Velg **resolution/oppløsning** og slå av "**dgVoodoo Watermark**". (Jeg bruker samme resolution som skjermen min, strekkes da til 16:9)
     * [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
     * **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**".
