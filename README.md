@@ -47,12 +47,8 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
    * FGPGULL1.mdf (CD1 Hvit) igjen.
 3. Oppdater med `FGPGOLD_UPD12.exe` - Andre oppdateringer arkivert på [FlåklypaFix](https://sites.google.com/view/flaklypafix/)
 4. Erstatt `FGP.exe` i `C:\Program Files (x86)\Flåklypa Grand Prix` med [den moderne versjonen - replacement executable](https://github.com/Hawkling/Flaklypa_Grand_Prix_2000-2002_Preservation_Project/releases/tag/replacement-executable). (samme fil som archive.org)
-
-> **Du kan prøve å spille nå, men det er anbefalt med dgVoodoo2.** Lag en snarvei til skrivebordet. 
->
-> Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `.exe`-filen.
-
-#### **Sterkt anbefalt: dgVoodoo2 for "Borderless windowed fullscreen" og høyere oppløsning.**
+> **Du kan prøve å spille nå, men det er anbefalt med dgVoodoo2.**
+**Sterkt anbefalt: dgVoodoo2 for "Borderless windowed fullscreen" og høyere oppløsning.**
 5. [Last ned dgVoodoo2](https://dege.freeweb.hu/dgVoodoo2/dgVoodoo2/)
 6. Kopier `dgVoodooCpl.exe`, `dgVoodoo.conf` og filer fra `MS\x86` (inkl. `DDraw.dll`) til spillmappen. (Sammen med FGP.exe)
 7. Åpne `dgVoodooCpl.exe`:
@@ -60,7 +56,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
     * **[DirectX](https://imgur.com/BzplWw1):** Velg **resolution/oppløsning** og slå av "**dgVoodoo Watermark**".
     * [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
     * **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**".
-
+> Lag en snarvei til skrivebordet.  Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `.exe`-filen.
 **Kos deg :)**
 
 ---
