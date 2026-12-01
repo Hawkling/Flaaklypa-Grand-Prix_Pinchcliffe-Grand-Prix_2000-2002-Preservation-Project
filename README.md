@@ -64,7 +64,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 >   1920×1080  16:9, blir til 1440×1080 for 4:3.
 10. [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
 11. **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**".
-> Lag en snarvei til skrivebordet.  Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `.exe`-filen.
+> Lag en `FGP.exe` snarvei til skrivebordet.  Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `.exe`-filen.
 
 **Kos deg :)**
 
