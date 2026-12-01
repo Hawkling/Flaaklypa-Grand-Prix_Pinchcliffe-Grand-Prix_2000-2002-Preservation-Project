@@ -61,7 +61,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 > 
 >  For 16:9: *Unspecified*, og skriv samme resolution som skjermen, da strekkes bilde.
 > 
->>  Jeg har spilt mest på 16:9, men begge funker helt fint.
+>>  [Jeg har spilt mest på 16:9, men begge funker helt fint](https://imgur.com/RN7lggD).
 
 9. **[DirectX](https://imgur.com/BzplWw1):** Velg **resolution/oppløsning** og slå av "**dgVoodoo Watermark**".
 >  
