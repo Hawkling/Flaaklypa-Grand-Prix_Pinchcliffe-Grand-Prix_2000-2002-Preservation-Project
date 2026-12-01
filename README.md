@@ -56,12 +56,12 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 5. [Last ned dgVoodoo2](https://dege.freeweb.hu/dgVoodoo2/dgVoodoo2/). (Første på "Latest stable version")
 6. Kopier `dgVoodooCpl.exe`, `dgVoodoo.conf` og alle filene fra `MS\x86` (inkl. `DDraw.dll`) til `C:\Program Files (x86)\Flåklypa Grand Prix` etter installasjon, sammen med den nye `FGP.exe`.
 7. Åpne `dgVoodooCpl.exe`:
-8. **General:** Scaling mode: *Keep aspect ratio* (4:3) eller *Unspecified*.
+8. [**General:**](https://imgur.com/RN7lggD) Scaling mode: *Keep aspect ratio* (4:3) eller *Unspecified*.
 >  For 4:3: *Centered, keep aspect ratio*, og en resolution med samme høyde som skjermen.
 > 
 >  For 16:9: *Unspecified*, og skriv samme resolution som skjermen, da strekkes bilde.
 > 
->>  [Jeg har spilt mest på 16:9, men begge funker helt fint](https://imgur.com/RN7lggD).
+>>  Jeg har spilt mest på 16:9, men begge funker helt fint.
 
 9. **[DirectX](https://imgur.com/BzplWw1):** Velg **resolution/oppløsning** og slå av "**dgVoodoo Watermark**".
 >  
