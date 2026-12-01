@@ -38,21 +38,22 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 * Uten Windows: [Linux gjennom Lutris](https://lutris.net/games/pinchcliffe-grand-prix/) - [Linux guide av tjerandb](https://github.com/tjerandb/Flaklypa_Grand_Prix_2000-2002_Preservation_Project/blob/main/linux.md) - [Mac guide](https://hals.app/blog/fgp-modern/)
 
 ### Installasjonsguide for windows 11: Flåklypa Grand Prix Gullutgave (2002)
-1. Monter CD-filene med [WinCDEmu](https://wincdemu.sysprogs.org/) (eller pakk dem ut med [Universal Extractor](https://github.com/bioruebe/uniextract2)) og installer i denne rekkefølgen:
+1. Last ned gullutgaven. eller finn fram den gamle CDen.
+2. Monter CD-filene med [WinCDEmu](https://wincdemu.sysprogs.org/) (eller pakk dem ut med [Universal Extractor](https://github.com/bioruebe/uniextract2)) og installer i denne rekkefølgen:
     * FGPGULL1.mdf (CD1 Hvit)
     * FGPGULL2.mdf (CD2 Svart)
     * FGPGULL1.mdf (CD1 Hvit) igjen.
-2. Oppdater med `FGPGOLD_UPD12.exe` - Andre oppdateringer arkivert på [FlåklypaFix](https://sites.google.com/view/flaklypafix/)
-3. Erstatt `FGP.exe` i `C:\Program Files (x86)\Flåklypa Grand Prix` med [den moderne versjonen - replacement executable](https://github.com/Hawkling/Flaklypa_Grand_Prix_2000-2002_Preservation_Project/releases/tag/replacement-executable). (samme fil som archive.org)
+3. Oppdater med `FGPGOLD_UPD12.exe` - Andre oppdateringer arkivert på [FlåklypaFix](https://sites.google.com/view/flaklypafix/)
+4. Erstatt `FGP.exe` i `C:\Program Files (x86)\Flåklypa Grand Prix` med [den moderne versjonen - replacement executable](https://github.com/Hawkling/Flaklypa_Grand_Prix_2000-2002_Preservation_Project/releases/tag/replacement-executable). (samme fil som archive.org)
 
 > **Grunnleggende installasjon fullført. Du kan spille nå.** Lag en snarvei til skrivebordet. 
 >
 > Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `.exe`-filen.
 
 #### **Sterkt anbefalt: dgVoodoo2 for "Borderless windowed fullscreen" og høyere oppløsning.**
-4. [Last ned dgVoodoo2](https://dege.freeweb.hu/dgVoodoo2/dgVoodoo2/)
-5. Kopier `dgVoodooCpl.exe`, `dgVoodoo.conf` og filer fra `MS\x86` (inkl. `DDraw.dll`) til spillmappen. (Sammen med FGP.exe)
-6. Åpne `dgVoodooCpl.exe`:
+5. [Last ned dgVoodoo2](https://dege.freeweb.hu/dgVoodoo2/dgVoodoo2/)
+6. Kopier `dgVoodooCpl.exe`, `dgVoodoo.conf` og filer fra `MS\x86` (inkl. `DDraw.dll`) til spillmappen. (Sammen med FGP.exe)
+7. Åpne `dgVoodooCpl.exe`:
     * **General:** Scaling mode: *Keep aspect ratio* (4:3) eller *Unspecified* (fyller skjermen, mest sannsynlig 16:9, gjør at bilde strekkes).
     * **[DirectX](https://imgur.com/BzplWw1):** Velg **resolution/oppløsning** og slå av "**dgVoodoo Watermark**".
     * [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
