@@ -65,6 +65,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 10. [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
 11. **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**".
 > Lag en snarvei til skrivebordet.  Hvis spillet ikke starter, bruk Windows XP [kompatibilitetsmodus](https://imgur.com/pPUNzuL) på `.exe`-filen.
+
 **Kos deg :)**
 
 ---
