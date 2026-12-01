@@ -56,7 +56,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 8. **General:** Scaling mode: *Keep aspect ratio* (4:3) eller *Unspecified*.
 >  For 4:3: *Centered, keep aspect ratio*, og en resolution med samme høyde som skjermen.
 > 
->  For 16:9: *Unspecified*, og skriv samme resolution som skjermen, da strekkes bilde.
+>  For 16:9: *Unspecified*, og skriv samme resolution som skjermen, da strekkes bilde. >> Jeg har spilt mest på 16:9,det funker helt fint.
 
 9. **[DirectX](https://imgur.com/BzplWw1):** Velg **resolution/oppløsning** og slå av "**dgVoodoo Watermark**".
 >  
