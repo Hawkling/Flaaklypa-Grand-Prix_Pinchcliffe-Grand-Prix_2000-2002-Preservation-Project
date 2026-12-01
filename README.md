@@ -50,7 +50,8 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 4. Erstatt `FGP.exe` i installasjonsmappen `C:\Program Files (x86)\Flåklypa Grand Prix` med [den moderne versjonen](https://github.com/Hawkling/Flaklypa_Grand_Prix_2000-2002_Preservation_Project/releases/tag/replacement-executable)
 > Samme fil er inkludert i archive.org "Crack" mappen.
 
- **Du kan prøve å spille nå, men med nyere operativsystemer og skjermer er det er sterkt anbefalt med dgVoodoo2, for "Borderless windowed fullscreen" og høyere oppløsning.**
+> **Du kan prøve å spille nå, men med nyere operativsystemer og skjermer er det er sterkt anbefalt med dgVoodoo2, for "Borderless windowed fullscreen" og høyere oppløsning.**
+> 
 > **Dette hindrer svart skjerm!**
 5. [Last ned dgVoodoo2](https://dege.freeweb.hu/dgVoodoo2/dgVoodoo2/). (Første på "Latest stable version")
 6. Kopier `dgVoodooCpl.exe`, `dgVoodoo.conf` og alle filene fra `MS\x86` (inkl. `DDraw.dll`) til `C:\Program Files (x86)\Flåklypa Grand Prix` etter installasjon, sammen med den nye `FGP.exe`.
