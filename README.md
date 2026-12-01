@@ -26,7 +26,7 @@ Bedre tilgjengelighet av gamle spill kunne også unngått at det kulturelle fota
 
 Interesse for offisielle nyutgivelser kan også vises ved å stemme på [GOG Dreamlist](https://www.gog.com/dreamlist/game/pinchcliffe-grand-prix-2000).
 
-Håper Nasjonalbiblioteket endelig får gang på dette de neste åra!
+Håper Nasjonalbiblioteket endelig får gang på spill-arkivering de neste åra!
 
 ---
 
