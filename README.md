@@ -12,7 +12,7 @@ These games have not been commercially available for many years.
 ---
 
 ## Bevaring av norsk spillhistorie og digital kulturarv
-Jeg hadde kjøpt 2000-2002 versjonen på GOG eller Steam med en gang!
+Jeg hadde kjøpt 2000-2002 versjonen på GOG eller Steam med en gang, hvis det hadde vært tilgjengelig!
 
 Spill som ikke lenger blir solgt burde alle bli offentlig arkivert etter en viss tid så de ikke blir tapt. Gi rettighetshaverne for eksempel 10år etter slutt for salg, da har de sjanse til å fikse det hvis de vil.
 
