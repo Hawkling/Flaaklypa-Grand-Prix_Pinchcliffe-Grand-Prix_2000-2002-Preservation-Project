@@ -38,7 +38,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 * [Originalen (2000)](https://archive.org/details/flaklypa-grand-prix-cracket) Guide følger med.
 * [Andre arkiverte versjoner og nye opplastinger](https://archive.org/search?query=Fl%C3%A5klypa+Grand+Prix&and%5B%5D=mediatype%3A%22software%22)
 * [Stem på GOG Dreamlist for nyutgivelse!](https://www.gog.com/dreamlist/game/pinchcliffe-grand-prix-2000)
-* Guider uten Windows: [Linux gjennom Lutris](https://lutris.net/games/pinchcliffe-grand-prix/) - [Linux guide by tjerandb here](linux.md) - [Mac guide](https://hals.app/blog/fgp-modern/)
+* Guider uten Windows: [Linux via Lutris](https://lutris.net/games/pinchcliffe-grand-prix/) - [Linux via Bottles - tjerandb](linux.md) - [Mac via Wine/Whisky - Hals](https://hals.app/blog/fgp-modern/)
 
 ### Installasjonsguide for windows 11: Flåklypa Grand Prix Gullutgave (2002)
 1. Last ned [Gullutgaven](https://archive.org/details/flaklypagullutgave), eller finn fram den gamle CDen. [Bilde av hvordan å direkte nedlaste, og torrent alternativ](https://imgur.com/f6riOXe).
