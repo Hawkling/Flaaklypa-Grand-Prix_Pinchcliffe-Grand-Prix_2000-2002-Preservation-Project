@@ -54,7 +54,7 @@ Guider uten Windows: [Linux via Lutris](https://lutris.net/games/pinchcliffe-gra
 > **Du kan prøve å spille nå, men med nyere operativsystemer og skjermer er det er sterkt anbefalt med dgVoodoo2, for "Borderless windowed fullscreen" og høyere oppløsning.**
 > 
 > **Dette hindrer svart skjerm!**
-5. [Last ned dgVoodoo2](https://dege.freeweb.hu/dgVoodoo2/dgVoodoo2/). (Første på "Latest stable version")
+5. [Last ned dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2/releases).
 6. [Kopier](https://imgur.com/eBncu96) `dgVoodooCpl.exe`, `dgVoodoo.conf` og alle filene fra `MS\x86` (inkl. `DDraw.dll`) til `C:\Program Files (x86)\Flåklypa Grand Prix` etter installasjonen, [legg sammen med den nye `FGP.exe`](https://imgur.com/wMl9SbR).
 7. Åpne `dgVoodooCpl.exe` for innstilinger 
 8. [**General**](https://imgur.com/RN7lggD): Scaling mode: *Keep aspect ratio* (4:3) eller *Unspecified*.
