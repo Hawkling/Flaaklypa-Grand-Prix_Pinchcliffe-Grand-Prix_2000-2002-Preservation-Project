@@ -70,6 +70,8 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 >   2560×1440  16:9, blir til 1920x1440 for 4:3.
 >  
 >   1920×1080  16:9, blir til 1440×1080 for 4:3.
+>
+> Hvis du setter til resolution samme som skjermen din så strekker bilde seg over hele skjermen.
 10. [**Høyreklikk**, velg "Show all sections of the configuration"](https://imgur.com/mnglcos)
 11. **[GeneralExt](https://imgur.com/a/74R3CFy):** aktiver "**Borderless**", "**Fullscreen size**" og "**Fake**". Trykk apply.
 > Lag en `FGP.exe` snarvei til skrivebordet.
