@@ -53,7 +53,7 @@ De originale spillene har aldri blitt utgitt digitalt og er ikke lenger kommersi
 > 
 > **Dette hindrer svart skjerm!**
 5. [Last ned dgVoodoo2](https://dege.freeweb.hu/dgVoodoo2/dgVoodoo2/). (Første på "Latest stable version")
-6. [Kopier](https://imgur.com/eBncu96) `dgVoodooCpl.exe`, `dgVoodoo.conf` og alle filene fra `MS\x86` (inkl. `DDraw.dll`) til `C:\Program Files (x86)\Flåklypa Grand Prix` etter installasjon, [sammen med den nye `FGP.exe`](https://imgur.com/wMl9SbR).
+6. [Kopier](https://imgur.com/eBncu96) `dgVoodooCpl.exe`, `dgVoodoo.conf` og alle filene fra `MS\x86` (inkl. `DDraw.dll`) til `C:\Program Files (x86)\Flåklypa Grand Prix` etter installasjonen, [legg sammen med den nye `FGP.exe`](https://imgur.com/wMl9SbR).
 7. Åpne `dgVoodooCpl.exe` for innstilinger 
 8. [**General**](https://imgur.com/RN7lggD): Scaling mode: *Keep aspect ratio* (4:3) eller *Unspecified*.
 >  For 4:3: *Centered, keep aspect ratio*, og en resolution med samme høyde som skjermen.
